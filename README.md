@@ -35,6 +35,8 @@ The official portfolio and content studio for Darpan Photography in Deoghar, Jha
 
 Darpan Photography covers weddings, editorials, and live events. The website gives visitors a place to browse the work, explore services, and read the Journal. Studio Admin gives the photographer one place to manage the portfolio and the content that appears around it.
 
+NOTE: The code has been kept private for security & privacy reasons.
+
 ## Public website features
 
 ### Homepage and navigation
